@@ -1,8 +1,8 @@
 {
  "schema": "verified-pointer-v1",
- "version": "verified-2026-12-27-e3593bd2",
- "bundle": "verified-2026-12-27-e3593bd2.json",
- "sha256": "7844de09f410384bd8c610798c1b78e8d5e847ddd284d8ad14ad39be9a9b4dbe",
- "size": 1622122,
+ "version": "verified-2026-12-27-988679ae",
+ "bundle": "verified-2026-12-27-988679ae.json",
+ "sha256": "593d8be03a51d047765f53aa4f41031d00212a5363dca9bf13ea2114ef358d52",
+ "size": 1621560,
  "sourceCount": 297
 }
